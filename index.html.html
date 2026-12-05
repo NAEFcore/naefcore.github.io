@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INSF Official Global Portal — International Northern Ssireum Federation</title>
+<style>
+  body { font-family: 'Georgia', serif; background: #101214; color: #e5c158; margin: 0; padding: 25px 20px; text-align: center; }
+  .wrapper { max-width: 1120px; margin: 0 auto; }
+  .lang-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+  .lang-btn { background: #1c1e20; border: 1px solid #8a6d3b; color: #e5c158; padding: 8px 15px; font-size: 13px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+  .lang-btn.active, .lang-btn:hover { background: #d4af37; color: #121212; }
+  header { border-bottom: 1px solid #8a6d3b; padding-bottom: 25px; margin-bottom: 35px; }
+  .badge { display: inline-block; padding: 5px 14px; border: 1px solid #8a6d3b; border-radius: 20px; font-size: 11px; letter-spacing: 2px; color: #c5a059; margin-bottom: 12px; }
+  h1 { font-size: 28px; letter-spacing: 2px; margin: 5px 0 8px; color: #f5dfa0; }
+  p.subtitle { color: #aaa; font-size: 14px; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; text-align: start; }
+  .card { background: #1a1c1e; border: 1px solid #8a6d3b; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card-tag { font-size: 11px; color: #c5a059; letter-spacing: 1.5px; margin-bottom: 8px; font-weight: bold; }
+  .card h2 { font-size: 19px; color: #f5dfa0; margin: 0 0 12px; line-height: 1.35; }
+  .card p { font-size: 13.5px; color: #bbb; line-height: 1.6; margin: 0 0 22px; }
+  .btn { display: block; text-align: center; padding: 12px 16px; background: linear-gradient(135deg, #d4af37, #aa7c11); color: #121212; text-decoration: none; font-weight: bold; font-size: 13px; border-radius: 4px; }
+  footer { margin-top: 45px; padding-top: 20px; border-top: 1px solid #2c2c2c; font-size: 12px; color: #777; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="lang-bar">
+    <button type="button" class="lang-btn active" onclick="setLang('en', this)">English</button>
+    <button type="button" class="lang-btn" onclick="setLang('es', this)">Español</button>
+    <button type="button" class="lang-btn" onclick="setLang('ar', this)">العربية</button>
+    <button type="button" class="lang-btn" onclick="setLang('pt', this)">Português</button>
+    <button type="button" class="lang-btn" onclick="setLang('fr', this)">Français</button>
+  </div>
+  <header>
+    <div class="badge" id="badgeText">UNESCO 2003 CONVENTION ICH NETWORK</div>
+    <h1 id="mainTitle">INTERNATIONAL NORTHERN SSIRUM FEDERATION</h1>
+    <p class="subtitle" id="subTitle">INSF Official Global Administration, Certification &amp; Transmission Hub</p>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag1">01 • TRAINING CENTER</div>
+        <h2 id="title1">Official Training Center Portal</h2>
+        <p id="desc1">Register new local Dojangs and issue official INSF Training Center certificates with automated registration numbers for National Branch Directors.</p>
+      </div>
+      <a href="https://github.io" target="_blank" class="btn" id="btn1">OPEN TRAINING CENTER →</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag2">02 • TRANSMISSION COMMUNITY</div>
+        <h2 id="title2">Transmission Community Plaque</h2>
+        <p id="desc2">Generate high-resolution designation plaques (Charcoal Navy &amp; Royal Bronze) for certified local Dojangs and National Transmission Communities.</p>
+      </div>
+      <a href="https://github.io" target="_blank" class="btn" id="btn2">OPEN PLAQUE GENERATOR →</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag3">03 • REGISTRY &amp; ALUMNI</div>
+        <h2 id="title3">Verified Center &amp; Alumni Directory</h2>
+        <p id="desc3">Search and verify officially registered INSF Training Centers, Master representatives, and global community members across partner nations.</p>
+      </div>
+      <a href="https://github.io" target="_blank" class="btn" id="btn3">SEARCH REGISTRY &amp; ALUMNI →</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag4">04 • DAN ID CARD</div>
+        <h2 id="title4">Official Dan Rank ID Card Portal</h2>
+        <p id="desc4">Create high-resolution Front &amp; Back official Dan Rank ID Cards (1st–9th Dan) with member portrait photos and serial verification.</p>
+      </div>
+      <a href="https://github.io" target="_blank" class="btn" id="btn4">OPEN ID CARD PORTAL →</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag5">05 • DAN CERTIFICATE</div>
+        <h2 id="title5">Official Dan Certificate Generator</h2>
+        <p id="desc5">Generate and print official high-resolution Dan certificates (Regular &amp; Honorary, 1st–9th Dan) with Hanja conversion, national flag, and seal.</p>
+      </div>
+      <a href="https://github.io" target="_blank" class="btn" id="btn5">OPEN CERTIFICATE SYSTEM →</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag6">06 • MERLOT LEARNING HUB</div>
+        <h2 id="title6">CSU MERLOT Certification Program</h2>
+        <p id="desc6">Access the 12-week National Trainee &amp; Executive Fellowship ePortfolio on the California State University MERLOT platform.</p>
+      </div>
+      <a href="https://merlot.org" target="_blank" class="btn" id="btn6">ACCESS MERLOT HUB ↗</a>
+    </div>
+    <div class="card">
+      <div>
+        <div class="card-tag" id="tag7">07 • INSTRUCTOR CURRICULUM</div>
+        <h2 id="title7">Ssireum Video &amp; Comparative Research</h2>
+        <p id="desc7">Interactive multimedia curriculum featuring Northern Ssireum technical videos, Silk Road comparative wrestling research, and heritage modules.</p>
+      </div>
+      <a href="https://run.app" target="_blank" class="btn" id="btn7">OPEN LEARNING CURRICULUM ↗</a>
+    </div>
+  </div>
+  <footer id="footerText">
+    <strong>INTERNATIONAL NORTHERN SSIRUM FEDERATION (INSF)</strong><br>
+    A U.S. Public Benefit Corporation • Est. 2016 • In Practice of Article 15 of the UNESCO 2003 Convention
+  </footer>
+</div>
+
+<script>
+const i18n = {
+  en: {
+    dir: "ltr",
+    badge: "UNESCO 2003 CONVENTION ICH NETWORK",
+    mainTitle: "INTERNATIONAL NORTHERN SSIRUM FEDERATION",
+    subTitle: "INSF Official Global Administration, Certification & Transmission Hub",
+    tag1: "01 • TRAINING CENTER", title1: "Official Training Center Portal",
+    desc1: "Register new local Dojangs and issue official INSF Training Center certificates with automated registration numbers for National Branch Directors.",
+    btn1: "OPEN TRAINING CENTER →",
+    tag2: "02 • TRANSMISSION COMMUNITY", title2: "Transmission Community Plaque",
+    desc2: "Generate high-resolution designation plaques (Charcoal Navy & Royal Bronze) for certified local Dojangs and National Transmission Communities.",
+    btn2: "OPEN PLAQUE GENERATOR →",
+    tag3: "03 • REGISTRY & ALUMNI", title3: "Verified Center & Alumni Directory",
+    desc3: "Search and verify officially registered INSF Training Centers, Master representatives, and global community members across partner nations.",
+    btn3: "SEARCH REGISTRY & ALUMNI →",
+    tag4: "04 • DAN ID CARD", title4: "Official Dan Rank ID Card Portal",
+    desc4: "Create high-resolution Front & Back official Dan Rank ID Cards (1st–9th Dan) with member portrait photos and serial verification.",
+    btn4: "OPEN ID CARD PORTAL →",
+    tag5: "05 • DAN CERTIFICATE", title5: "Official Dan Certificate Generator",
+    desc5: "Generate and print official high-resolution Dan certificates (Regular & Honorary, 1st–9th Dan) with Hanja conversion, national flag, and seal.",
+    btn5: "OPEN CERTIFICATE SYSTEM →",
+    tag6: "06 • MERLOT LEARNING HUB", title6: "CSU MERLOT Certification Program",
+    desc6: "Access the 12-week National Trainee & Executive Fellowship ePortfolio on the California State University MERLOT platform.",
+    btn6: "ACCESS MERLOT HUB ↗",
+    tag7: "07 • INSTRUCTOR CURRICULUM", title7: "Ssireum Video & Comparative Research",
+    desc7: "Interactive multimedia curriculum featuring Northern Ssireum technical videos, Silk Road comparative wrestling research, and heritage modules.",
+    btn7: "OPEN LEARNING CURRICULUM ↗",
+    footer: "<strong>INTERNATIONAL NORTHERN SSIRUM FEDERATION (INSF)</strong><br>A U.S. Public Benefit Corporation • Est. 2016 • In Practice of Article 15 of the UNESCO 2003 Convention"
+  },
+  es: {
+    dir: "ltr",
+    badge: "RED PCI DE LA CONVENCIÓN UNESCO 2003",
+    mainTitle: "FEDERACIÓN INTERNACIONAL DE SSIRUM DEL NORTE",
+    subTitle: "Centro Oficial Global de Administración, Certificación y Transmisión de la INSF",
+    tag1: "01 • CENTRO DE ENTRENAMIENTO", title1: "Portal Oficial de Centros de Entrenamiento",
+    desc1: "Registre nuevos Dojangs locales y emita certificados oficiales de Centros de Entrenamiento INSF con números de registro automáticos.",
+    btn1: "ABRIR CENTRO DE ENTRENAMIENTO →",
+    tag2: "02 • COMUNIDAD DE TRANSMISIÓN", title2: "Placa de Comunidad de Transmisión",
+    desc2: "Genere placas oficiales de alta resolución (Azul Carbón y Bronce Real) para Dojangs certificados y Comunidades Nacionales de Transmisión.",
+    btn2: "ABRIR GENERADOR DE PLACAS →",
+    tag3: "03 • REGISTRO Y EXALUMNOS", title3: "Directorio Verificado de Centros y Miembros",
+    desc3: "Busque y verifique Centros de Entrenamiento INSF registrados, maestros representantes y miembros de la comunidad global.",
+    btn3: "BUSCAR REGISTRO Y MIEMBROS →",
+    tag4: "04 • TARJETA DE GRADO DAN", title4: "Portal Oficial de Tarjetas de Identificación Dan",
+    desc4: "Cree tarjetas oficiales de grado Dan (1.º a 9.º Dan) de alta resolución con fotografía y verificación de número de serie.",
+    btn4: "ABRIR PORTAL DE TARJETAS DAN →",
+    tag5: "05 • CERTIFICADO DE GRADO DAN", title5: "Generador Oficial de Certificados Dan",
+    desc5: "Genere e imprima certificados oficiales de grado Dan (Regular y Honorario, 1.º a 9.º Dan) con bandera nacional y sello oficial.",
+    btn5: "ABRIR SISTEMA DE CERTIFICADOS →",
+    tag6: "06 • CENTRO DE APRENDIZAJE MERLOT", title6: "Programa de Certificación CSU MERLOT",
+    desc6: "Acceda al portafolio académico de 12 semanas y al programa ejecutivo en la plataforma MERLOT de la Universidad Estatal de California.",
+    btn6: "ACCEDER A MERLOT ↗",
+    tag7: "07 • CURRÍCULO DE INSTRUCTORES", title7: "Videos de Ssireum e Investigación Comparada",
+    desc7: "Currículo multimedia interactivo con videos técnicos de Ssireum del Norte, investigación comparada de la Ruta de la Seda y patrimonio.",
+    btn7: "ABRIR CURRÍCULO DE ESTUDIO ↗",
+    footer: "<strong>INTERNATIONAL NORTHERN SSIRUM FEDERATION (INSF)</strong><br>Corporación de Beneficio Público de EE. UU. • Est. 2016 • En aplicación del Artículo 15 de la Convención UNESCO 2003"
+  },
+  ar: {
+    dir: "rtl",
+    badge: "شبكة التراث الثقافي غير المادي لاتفاقية اليونسكو 2003",
+    mainTitle: "الاتحاد الدولي للمصارعة الشمالية (INSF)",
+    subTitle: "البوابة العالمية الرسمية للإدارة والاعتماد ونقل التراث للاتحاد",
+    tag1: "01 • مراكز التدريب", title1: "البوابة الرسمية لمراكز التدريب",
+    desc1: "تسجيل الأندية المحلية الجديدة وإصدار شهادات مراكز التدريب المعتمدة بأرقام تسجيل تلقائية لمديري الفروع الوطنية.",
+    btn1: "← فتح بوابة مراكز التدريب",
+    tag2: "02 • مجتمعات نقل التراث", title2: "لوحة مجتمع نقل التراث المعتمدة",
+    desc2: "إصدار لوحات اعتماد عالية الدقة للأندية المحلية المعتمدة ومجتمعات نقل التراث الوطنية.",
+    btn2: "← فتح نظام إصدار اللوحات",
+    tag3: "03 • السجل والخريجون", title3: "دليل المراكز المعتمدة والأعضاء",
+    desc3: "البحث والتحقق من مراكز التدريب المسجلة رسمياً وممثلي الأساتذة وأعضاء المجتمع الدولي.",
+    btn3: "← البحث في السجل والدليل",
+    tag4: "04 • بطاقة رتبة دان", title4: "بوابة بطاقات الهوية الرسمية لرتب دان",
+    desc4: "إنشاء بطاقات هوية رسمية عالية الدقة (من 1 إلى 9 دان) من الأمام والخلف مع الصورة الشخصية والرقم التسلسلي.",
+    btn4: "← فتح بوابة بطاقات دان",
+    tag5: "05 • شهادة رتبة دان", title5: "نظام إصدار شهادات دان الرسمية",
+    desc5: "إصدار وطباعة شهادات دان الرسمية والفخرية (من 1 إلى 9 دان) عالية الدقة مع العلم الوطني والختم الرسمي.",
+    btn5: "← فتح نظام الشهادات",
+    tag6: "06 • مركز التعلم MERLOT", title6: "برنامج الاعتماد الأكاديمي CSU MERLOT",
+    desc6: "الوصول إلى منهج الزمالة التنفيذية وبرنامج المتدربين الوطنيين لمدة 12 أسبوعاً على منصة جامعة ولاية كاليفورنيا.",
+    btn6: "↗ الدخول إلى منصة MERLOT",
+    tag7: "07 • منهج المدربين والبحث المقارن", title7: "فيديوهات السيروم والبحوث المقارنة",
+    desc7: "منهج تعليمي تفاعلي يضم الفيديوهات التقنية للمصارعة الشمالية ودراسات المصارعة المقارنة عبر طريق الحرير.",
+    btn7: "↗ فتح صفحة التعلم والبحوث",
+    footer: "<strong>الاتحاد الدولي للمصارعة الشمالية (INSF)</strong><br>مؤسسة نفع عام أمريكية • تأسست عام 2016 • تطبيقاً للمادة 15 من اتفاقية اليونسكو 2003"
+  },
+  pt: {
+    dir: "ltr",
+    badge: "REDE PCI DA CONVENÇÃO UNESCO 2003",
+    mainTitle: "FEDERAÇÃO INTERNACIONAL DE SSIRUM DO NORTE",
+    subTitle: "Portal Global Oficial de Administração, Certificação e Transmissão da INSF",
+    tag1: "01 • CENTRO DE TREINAMENTO", title1: "Portal Oficial de Centros de Treinamento",
+    desc1: "Registre novos Dojangs locais e emita certificados oficiais de Centros de Treinamento INSF com números de registro automáticos.",
+    btn1: "ABRIR CENTRO DE TREINAMENTO →",
+    tag2: "02 • COMUNIDADE DE TRANSMISSÃO", title2: "Placa de Comunidade de Transmissão",
+    desc2: "Gere placas oficiais de alta resolução (Azul Carvão e Bronze Real) para Dojangs certificados e Comunidades Nacionais.",
+    btn2: "ABRIR GERADOR DE PLACAS →",
+    tag3: "03 • REGISTRO E EX-ALUNOS", title3: "Diretório Verificado de Centros e Membros",
+    desc3: "Pesquise e verifique Centros de Treinamento INSF registrados, mestres representantes e membros da comunidade global.",
+    btn3: "PESQUISAR REGISTRO E MEMBROS →",
+    tag4: "04 • CARTÃO DE GRAU DAN", title4: "Portal Oficial de Cartões de Identificação Dan",
+    desc4: "Crie cartões oficiais de grau Dan (1.º ao 9.º Dan) de alta resolução com foto e verificação de número de série.",
+    btn4: "ABRIR PORTAL DE CARTÕES DAN →",
+    tag5: "05 • CERTIFICADO DE GRAU DAN", title5: "Gerador Oficial de Certificados Dan",
+    desc5: "Gere e imprima certificados oficiais de grau Dan (Regular e Honorário, 1.º ao 9.º Dan) com bandeira nacional e selo oficial.",
+    btn5: "ABRIR SISTEMA DE CERTIFICADOS →",
+    tag6: "06 • HUB DE APRENDIZAGEM MERLOT", title6: "Programa de Certificação CSU MERLOT",
+    desc6: "Acesse o portfólio de 12 semanas e o programa de Fellowship Executivo na plataforma MERLOT da Universidade Estadual da Califórnia.",
+    btn6: "ACESSAR HUB MERLOT ↗",
+    tag7: "07 • CURRÍCULO DE INSTRUTORES", title7: "Vídeos de Ssireum e Pesquisa Comparada",
+    desc7: "Currículo multimídia interativo com vídeos técnicos de Ssireum do Norte, pesquisa comparada da Rota da Seda e patrimônio.",
+    btn7: "ABRIR CURRÍCULO DE ESTUDO ↗",
+    footer: "<strong>INTERNATIONAL NORTHERN SSIRUM FEDERATION (INSF)</strong><br>Corporação de Benefício Público dos EUA • Est. 2016 • Em prática do Artigo 15 da Convenção UNESCO 2003"
+  },
+  fr: {
+    dir: "ltr",
+    badge: "RÉSEAU PCI DE LA CONVENTION UNESCO 2003",
+    mainTitle: "FÉDÉRATION INTERNATIONALE DE SSIRUM DU NORD",
+    subTitle: "Portail Mondial Officiel d'Administration, de Certification et de Transmission de l'INSF",
+    tag1: "01 • CENTRE D'ENTRAÎNEMENT", title1: "Portail Officiel des Centres d'Entraînement",
+    desc1: "Enregistrez de nouveaux Dojangs locaux et délivrez des certificats officiels de centres d'entraînement INSF avec numérotation automatique.",
+    btn1: "OUVRIR LE CENTRE D'ENTRAÎNEMENT →",
+    tag2: "02 • COMMUNAUTÉ DE TRANSMISSION", title2: "Plaque de Communauté de Transmission",
+    desc2: "Générez des plaques officielles haute résolution (Bleu Charbon et Bronze Royal) pour les Dojangs certifiés et les communautés nationales.",
+    btn2: "OUVRIR LE GÉNÉRATEUR DE PLAQUES →",
+    tag3: "03 • REGISTRE ET ANCIENS", title3: "Répertoire Vérifié des Centres et Membres",
+    desc3: "Recherchez et vérifiez les centres d'entraînement INSF enregistrés, les maîtres représentants et les membres de la communauté mondiale.",
+    btn3: "RECHERCHER DANS LE REGISTRE →",
+    tag4: "04 • CARTE DE GRADE DAN", title4: "Portail Officiel des Cartes d'Identité Dan",
+    desc4: "Créez des cartes officielles de grade Dan (1er au 9e Dan) haute résolution recto-verso avec photo et vérification de série.",
+    btn4: "OUVRIR LE PORTAIL DES CARTES DAN →",
+    tag5: "05 • CERTIFICAT DE GRADE DAN", title5: "Générateur Officiel de Certificats Dan",
+    desc5: "Générez et imprimez des certificats officiels de grade Dan (Régulier et Honorifique, 1er au 9e Dan) avec drapeau national et sceau.",
+    btn5: "OUVRIR LE SYSTÈME DE CERTIFICATS →",
+    tag6: "06 • PLATEFORME MERLOT", title6: "Programme de Certification CSU MERLOT",
+    desc6: "Accédez au programme de 12 semaines et au Fellowship Exécutif sur la plateforme MERLOT de l'Université d'État de Californie.",
+    btn6: "ACCÉDER À MERLOT ↗",
+    tag7: "07 • PROGRAMME DES INSTRUCTEURS", title7: "Vidéos de Ssireum et Recherche Comparée",
+    desc7: "Programme multimédia interactif comprenant des vidéos techniques de Ssireum du Nord et des recherches comparées de la Route de la Soie.",
+    btn7: "OUVRIR LE PROGRAMME D'ÉTUDE ↗",
+    footer: "<strong>INTERNATIONAL NORTHERN SSIRUM FEDERATION (INSF)</strong><br>Société d'utilité publique américaine • Fondée en 2016 • En application de l'Article 15 de la Convention UNESCO 2003"
+  }
+};
+
+function setLang(lang, btn) {
+  const t = i18n[lang];
+  document.documentElement.dir = t.dir;
+  document.documentElement.lang = lang;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('badgeText').innerText = t.badge;
+  document.getElementById('mainTitle').innerText = t.mainTitle;
+  document.getElementById('subTitle').innerText = t.subTitle;
+  for (let i = 1; i <= 7; i++) {
+    document.getElementById('tag' + i).innerText = t['tag' + i];
+    document.getElementById('title' + i).innerText = t['title' + i];
+    document.getElementById('desc' + i).innerText = t['desc' + i];
+    document.getElementById('btn' + i).innerText = t['btn' + i];
+  }
+  document.getElementById('footerText').innerHTML = t.footer;
+}
+</script>
+<script>
+  const base = "https://naefcore." + "github.io/";
+  document.getElementById('btn1').href = base + "training-center/";
+  document.getElementById('btn2').href = base + "COMMUNITY/";
+  document.getElementById('btn3').href = base + "training-center/";
+  document.getElementById('btn4').href = base + "DAN/";
+  document.getElementById('btn5').href = base + "insfcertificate/";
+  document.getElementById('btn6').href = "https://www." + "merlot.org/merlot/viewCoursePortfolio.htm?id=1379736";
+  document.getElementById('btn7').href = "https://ais-dev-erjtm6e3f6katog6i5sgd4-87873142145." + "asia-northeast1.run.app/instructor-curriculum";
+</script>
+
+</body>
+</html>
